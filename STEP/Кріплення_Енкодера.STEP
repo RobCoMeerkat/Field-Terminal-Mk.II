@@ -2,9 +2,9 @@ ISO-10303-21;
 HEADER;
 FILE_DESCRIPTION (( 'STEP AP214' ),
     '1' );
-FILE_NAME ('Крепление_Энкодера.STEP',
+FILE_NAME ('ГЉГ°ГҐГЇГ«ГҐГ­ГЁГҐ_ГќГ­ГЄГ®Г¤ГҐГ°Г .STEP',
     '2026-08-17T03:34:08',
-    ( 'Пользователь Windows' ),
+    ( 'ГЏГ®Г«ГјГ§Г®ГўГ ГІГҐГ«Гј Windows' ),
     ( '' ),
     'SwSTEP 2.0',
     'SolidWorks 2023',
